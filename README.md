@@ -7,7 +7,7 @@
 <h1 align="center">hi, i'm <a href="https://hilthon.vercel.app">Hilthon</a>!</h1>
 <h3 align="center">welcome to my profile :)</h3>
 
-<p align="center">i'm a data scientist who builds databases, languages, games and tools from scratch～☆</p>
+<p align="center">i'm a data science student who builds databases, languages, games and tools from scratch～☆</p>
 
 <p align="center"><i>七転び八起き</i></p>
 
