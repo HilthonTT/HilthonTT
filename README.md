@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://hilthon.vercel.app">
-    <img src="wallpaper.png" alt="Banner" width="50%">
+    <img src="wallpaper.webp" alt="Banner" width="50%">
   </a>
 </p>
 
